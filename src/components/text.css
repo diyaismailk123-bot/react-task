@@ -1,0 +1,16 @@
+#div{
+    background-color: black;
+    width: 300px;
+     height:300px; 
+    margin-top: 200px;
+    margin-left: 40%;
+     display: grid;
+     justify-content: center;
+     align-content: center;
+     border: 10px solid;
+}
+#color{
+   width: 80px;
+   height: 80px;
+    
+}
